@@ -1,0 +1,13 @@
+[project]
+name = "sensor-placement"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "numpy>=2.2.6",
+    "ortools>=9.15.6755",
+    "plotly>=5.0.0",
+    "shapely>=2.1.2",
+]

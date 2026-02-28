@@ -1,0 +1,6 @@
+.venv
+.claude
+.vscode
+CLAUDE.md
+
+__pycache__
